@@ -1,5 +1,3 @@
-## Tricks for Report Writing in LaTeX
-
 ### Adding online resources to the bibliography with Mendeley
 Currently, exporting a _Web Page_ reference type from Mendeley to BibTeX results in adding the the URL to the BibTeX field _url_. However, the URL is not visible in the bibliography as this field is ignored the standard BibTeX/LaTeX.
 
