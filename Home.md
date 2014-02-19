@@ -10,6 +10,7 @@ This page contains the general information and overview of a student projects. I
 * [Git](Git)
 * [Programming](Programming)
 * [Ubuntu](Ubuntu)
+* [ROS](ROS)
 
 ## Organisation
 
