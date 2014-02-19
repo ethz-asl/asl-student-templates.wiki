@@ -8,7 +8,8 @@ This page contains the general information and overview of a student projects. I
 
 * [Report](Report)
 * [Git](Git)
-* [C++ Programming](C++ Programming)
+* [Programming](Programming)
+* [Ubuntu](Ubuntu)
 
 ## Organisation
 
