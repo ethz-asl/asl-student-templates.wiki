@@ -6,7 +6,7 @@ Check [github.com/burrimi/ubuntu_helpers](http://github.com/burrimi/ubuntu_helpe
 * aslam libraries
 
 
-## Matlab
+
 ### Connect to IDES
 In your home folder:
 
