@@ -4,3 +4,16 @@ Check [github.com/burrimi/ubuntu_helpers](http://github.com/burrimi/ubuntu_helpe
 * ROS
 * Eclipse
 * aslam libraries
+
+
+## Matlab
+### Connect to IDES
+In your home folder:
+
+`sudo apt-get install cifs-utils`
+
+`mkdir mount_ides`
+
+Change UBUNTU_USERNAME and ETHZ_USERNAME and execute the following command:
+
+`sudo mount -t cifs -o 'username=gehrinch,uid=UBUNTU_USERNAME,gid=UBUNTU_USERNAME,domain=stud-ides.ethz.ch' '//stud-ides.ethz.ch/ETHZ_USERNAME' ~/mount_ides`
