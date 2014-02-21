@@ -16,4 +16,4 @@ In your home folder:
 
 Change UBUNTU_USERNAME and ETHZ_USERNAME and execute the following command:
 
-`sudo mount -t cifs -o 'username=gehrinch,uid=UBUNTU_USERNAME,gid=UBUNTU_USERNAME,domain=stud-ides.ethz.ch' '//stud-ides.ethz.ch/ETHZ_USERNAME' ~/mount_ides`
+`sudo mount -t cifs -o 'username=ETHZ_USERNAME,uid=UBUNTU_USERNAME,gid=UBUNTU_USERNAME,domain=stud-ides.ethz.ch' '//stud-ides.ethz.ch/ETHZ_USERNAME' ~/mount_ides`
