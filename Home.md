@@ -9,6 +9,7 @@ This page contains the general information and overview of a student projects. I
 * [Report](Report)
 * [Git](Git)
 * [Programming](Programming)
+* [Eclipse](Eclipse)
 * [Ubuntu](Ubuntu)
 * [ROS](ROS)
 
