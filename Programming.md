@@ -1,1 +1,0 @@
-https://github.com/ethz-asl/aslam_install/wiki/Programming-in-CC
