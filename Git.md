@@ -4,4 +4,4 @@ Depending on your project, register on [GitHub](http://github.com) and/or [BitBu
 
 ## Install
 
-`sudo apt-get install git`
+<code>sudo apt-get install git</code>
