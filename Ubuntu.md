@@ -1,6 +1,6 @@
 ### Installing software
 
-Check [github.com/burrimi/ubuntu_helpers](http://github.com/burrimi/ubuntu_helpers) for scripts to install
+Check [Scripts Folder](https://github.com/ethz-asl/asl-student-templates/tree/master/Scripts) for scripts to install
 * ROS
 * Eclipse
 * aslam libraries
