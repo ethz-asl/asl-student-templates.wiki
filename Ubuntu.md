@@ -1,3 +1,6 @@
+### NOTE
+do NOT install ubuntu 13.10, since ROS is not supported
+
 ### Installing software
 
 Check [Scripts Folder](https://github.com/ethz-asl/asl-student-templates/tree/master/Scripts) for scripts to install
