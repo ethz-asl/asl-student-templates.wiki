@@ -37,7 +37,7 @@ Use the bibliographies and the *cited by* functions to find related publications
 
 For the organization of your references, we recommend to use [Mendeley](http://www.mendeley.com), a free and cross-platform reference management software. As a handy feature, Mendeley can automatically build your BibTeX files. Make sure to follow [these instructions](http://www.library.ethz.ch/en/Dienstleistungen/Publizieren-registrieren-verwalten/Mendeley-Institutional-Edition) to access additional features.
 
-## Presentations
+## Presentation
 
 An informal _intermediate presentation_ (about 10 minutes presentation/discussion, no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
 
@@ -45,7 +45,7 @@ The _final presentation_ will take place at the end of the project. A test run i
 
 Exact dates and times for the intermediate and final presentations will be arranged by the lab administration.
 
-The durations of the final presentations are
+The duration of the final presentations are
 
 - Bachelor and Semester projects: 15 minutes presentation, 5 minutes questions / discussion,
 - Semester/Bachelor Project with integrated SoM: 22 minutes presentation, 8 minutes questions / discussion,
@@ -58,9 +58,7 @@ For the slides, we recommend to use the template as it is provided in this repos
 
 ## Report
 
-A report has to be handed in to the responsible supervisor. The report has to describe the full work performed during the entire project. A preliminary version has to be handed in **one week after the final presentation** or as determined with the supervisor. The preliminary version of the report is discussed with the supervisor. The final report has to be handed over to the responsible supervisor in **three paper copies**. All documents and files, including the report (original data and as a PDF-file) and the final presentation, have to be saved on a CD/DVD and handed in together with the final report.
-
-The report is evaluated based on the preliminary version with the requirement that the remarks are incorporated in the final report.
+A report has to be handed in to the responsible supervisor. The report has to describe the full work performed during the entire project. A preliminary version has to be handed in **per e-mail or printed one week after the final presentation** or as determined with the supervisor. The preliminary version of the report is discussed with the supervisor. The report is evaluated based on the preliminary version with the requirement that the remarks are incorporated in the final report.
 
 We recommend to use the LaTeX template as it is provided in this repository in ``Report/``. Information on the usage of LaTeX is given in ``Manuals/The Not So Short Introduction to LaTeX 2E.pdf``. Also, make sure to be familiar with the style guide described in ``Manuals/LaTeX Style Guide.pdf``.
 
@@ -82,3 +80,15 @@ For Studies on Mechatronics the grade consists of
 - **40%** General (Commitment, Methodology, Autonomy, Theory etc.),
 - **30%** Report,
 - **30%** Presentation.
+
+## Final Submission
+
+After you have revised your report based on the supervisors comments, please prepare a CD/DVD with the following contents:
+
+- Final report as PDF and as LaTeX source code,
+- Presentation as source file (e.g. PowerPoint) and as PDF,
+- All files (CAD, MATLAB, code etc.) used or created during the project.
+
+Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. The supervisor might also ask you to print and bind your report, but this is usually not necessary.
+
+Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality to the secretary.
