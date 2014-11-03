@@ -6,12 +6,10 @@ This repository is here to orient the students who conduct a project (Studies on
 
 This page contains the general information and overview of a student projects. Information to specific topics are given on the following pages:
 
-* [Report](Report)
-* [Git](Git)
-* [Programming](https://github.com/ethz-asl/programming_guidelines/wiki)
-* [Eclipse](Eclipse)
-* [Ubuntu](Ubuntu)
-* [ROS](ROS)
+* [**Report**](Report)
+* [**LaTeX**](LaTeX)
+* [**Git**](Git)
+* [**Programming**](Programming)
 
 ## Organisation
 
