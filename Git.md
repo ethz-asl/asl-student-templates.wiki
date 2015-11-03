@@ -8,7 +8,8 @@ Depending on your project, register on [GitHub](http://github.com) and/or [BitBu
 
 ### Documentation
 
-The official Git documentation is available at [http://git-scm.com/documentation](http://git-scm.com/documentation).
+The **official Git documentation** is available at [http://git-scm.com/documentation](http://git-scm.com/documentation).
+Github provides a nice **cheat sheet** [here](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) and a **workflow** descrpition [here](https://guides.github.com/introduction/flow/index.html).
 
 ### Git Clients
 
