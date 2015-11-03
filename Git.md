@@ -6,10 +6,11 @@ Depending on your project, register on [GitHub](http://github.com) and/or [BitBu
 
 <code>sudo apt-get install git</code>
 
-### Documentation
+### Documentation/Tutorials
 
 The **official Git documentation** is available at [http://git-scm.com/documentation](http://git-scm.com/documentation).
-Github provides a nice **cheat sheet** [here](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) and a **workflow** descrpition [here](https://guides.github.com/introduction/flow/index.html).
+Github provides a nice **cheat sheet** [here](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) and a **workflow** description [here](https://guides.github.com/introduction/flow/index.html).
+The tutorial by Atlassian is available [here](https://www.atlassian.com/git/).
 
 ### Git Clients
 
