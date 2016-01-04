@@ -6,7 +6,7 @@ This repository is here to orient the students who conduct a project (Studies on
 
 This page contains the general information and overview of a student projects. Information to specific topics are given on the following pages:
 
-* [**Report**](Report)
+* [**Report**](https://github.com/ethz-asl/asl-student-templates/wiki#report)
 * [**LaTeX**](LaTeX)
 * [**Git**](Git)
 * [**Programming**](Programming)
@@ -59,6 +59,8 @@ For the slides, we recommend to use the template as it is provided in this repos
 A report has to be handed in to the responsible supervisor. The report has to describe the full work performed during the entire project. A preliminary version has to be handed in **per e-mail or printed one week after the final presentation** or as determined with the supervisor. The preliminary version of the report is discussed with the supervisor. The report is evaluated based on the preliminary version with the requirement that the remarks are incorporated in the final report.
 
 We recommend to use the LaTeX template as it is provided in this repository in ``Report/``. Information on the usage of LaTeX is given in ``Manuals/The Not So Short Introduction to LaTeX 2E.pdf``. Also, make sure to be familiar with the style guide described in ``Manuals/LaTeX Style Guide.pdf``.
+
+An online lecture on how to write a report can be found [here](https://www.youtube.com/watch?v=sSnxXQgUCyY).
 
 ## Plagiarism
 
