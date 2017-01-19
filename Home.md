@@ -37,8 +37,14 @@ For the organization of your references, we recommend to use [Mendeley](http://w
 
 ## Presentation
 
-An informal _intermediate presentation_ (about 10 minutes presentation/discussion, no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
+### Intermediate Presentation ###
+An informal _intermediate presentation_ (no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation/discussion is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project. More specifically, the intermediate presentation:
+ - is not public, i.e. is only attended by the student, the 1-2 supervisors and Prof. Siegwart
+ - is rather a discussion than a presentation. Be prepared to be interrupted or asked questions while you present your work.
+ - takes 8-10 minutes
+ - does not necessarily require the use of slides. However, most students prepare ca. 5 slides (e.g. showing 1) Motivation, 2) Approach, 3) Work done so far and first results 4) current challenges 5) schedule and future work). Focus on the overall concepts rather than too many details when you discuss your work.
 
+### Final Presentation ###
 The _final presentation_ will take place at the end of the project. A test run is presented to and discussed with the supervisors 2–5 days before the public final presentation.
 
 Exact dates and times for the intermediate and final presentations will be arranged by the lab administration.
