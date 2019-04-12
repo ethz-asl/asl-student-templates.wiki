@@ -89,12 +89,12 @@ For Studies on Mechatronics the grade consists of
 
 ## Final Submission
 
-After you have revised your report based on the supervisors comments, please prepare a CD/DVD with the following contents:
+After you have revised your report based on the supervisors comments, please prepare a folder with the following contents:
 
 - Final report as PDF and as LaTeX source code,
 - Presentation as source file (e.g. PowerPoint) and as PDF,
 - All files (CAD, MATLAB, code etc.) used or created during the project.
 
-Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. The supervisor might also ask you to print and bind your report, but this is usually not necessary.
+Please provide a copy of the folder via shared folder (e.g. polybox) or USB drive to each supervisor and make sure to put the name of the project, your name and the semester on the label. The supervisor might also ask you to print and bind your report, but this is usually not necessary.
 
-Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality to the secretary.
+Finally, you have to hand in the folder together with the printed title page and the _signed_ Declaration of Originality to the secretary.
