@@ -1,6 +1,6 @@
 # ASL Student Templates
 
-This repository is here to orient the students who conduct a project (Studies on Mechatronics, Bachelor-, Semester-, and Master Theses) at the Autonomous Systems Lab (ASL) at ETH Zurich. It contains general information, guidelines, templates and helpful links.
+This repository is here to orient the students who conduct a project (Studies on Mechatronics, Seminar CSE Robotics, Bachelor-, Semester-, and Master Theses) at the Autonomous Systems Lab (ASL) at ETH Zurich. It contains general information, guidelines, templates and helpful links.
 
 **You can download all files and templates as a ZIP-file [here](https://github.com/ethz-asl/asl-student-templates/archive/master.zip).**
 
@@ -51,7 +51,7 @@ Exact dates and times for the intermediate and final presentations will be arran
 
 The duration of the final presentations are
 
-- Studies on Mechatronics (SoM): 10 minutes presentation, 5 minutes questions / discussion.
+- Studies on Mechatronics (SoM) and Seminar Computational Science and Engineering (CSE) in Robotics: 10 minutes presentation, 5 minutes questions / discussion.
 - Bachelor and Semester projects: 15 minutes presentation, 5 minutes questions / discussion,
 - Bachelor Project with integrated SoM: 22 minutes presentation, 8 minutes questions / discussion,
 - Master projects: 20 minutes presentation, 10 minutes questions / discussion,
@@ -81,7 +81,7 @@ You will be evaluated according to the ASL evaluation sheet. For Bachelor, Semes
 - **20%** Report,
 - **20%** Presentation .
 
-For Studies on Mechatronics the grade consists of
+For Studies on Mechatronics and Seminar CSE in Robotics the grade consists of
 
 - **40%** General (Commitment, Methodology, Autonomy, Theory etc.),
 - **30%** Report,
