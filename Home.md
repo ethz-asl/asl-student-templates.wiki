@@ -98,3 +98,7 @@ After you have revised your report based on the supervisors comments, please pre
 Please provide a copy of the folder via shared folder (e.g. polybox) or USB drive to each supervisor and make sure to put the name of the project, your name and the semester on the label. The supervisor might also ask you to print and bind your report, but this is usually not necessary.
 
 Finally, you have to hand in the folder together with the printed title page and the _signed_ Declaration of Originality to the secretary.
+
+### Inclusion in ETH Research Collection
+
+In most cases, we recommend publishing your thesis on the [ETH Research Collection](https://www.research-collection.ethz.ch/) as a publicly available record. This will allow researchers from around the world to search for, read and cite your work. There are some cases where this may not be possible, such as when commercially-valuable content is included, so please discuss with your supervisors. In either case, you can find more information about the research collection [here](https://documentation.library.ethz.ch/display/RC/Theses). At the same location, you will find a form that you can fill out and sign, then hand to your supervisor to sign to allow upload of your thesis to the research collection.
