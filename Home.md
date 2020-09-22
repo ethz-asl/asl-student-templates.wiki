@@ -33,7 +33,7 @@ Make sure to access these website from within the ETH network or use VPN. This g
 
 Use the bibliographies and the *cited by* functions to find related publications.
 
-For the organization of your references, we recommend to use [Mendeley](http://www.mendeley.com), a free and cross-platform reference management software. As a handy feature, Mendeley can automatically build your BibTeX files. Make sure to follow [these instructions](http://www.library.ethz.ch/en/Dienstleistungen/Publizieren-registrieren-verwalten/Mendeley-Institutional-Edition) to access additional features.
+For the organization of your references, we recommend to use [Mendeley](http://www.mendeley.com), a free and cross-platform reference management software. As a handy feature, Mendeley can automatically build your BibTeX files. Make sure to follow [these instructions](https://library.ethz.ch/en/publishing-and-archiving/writing-managing-references/managing-references/mendeley-institutional-edition.html) to access additional features.
 
 ## Presentation
 
