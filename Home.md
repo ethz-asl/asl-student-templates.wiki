@@ -33,18 +33,22 @@ Make sure to access these website from within the ETH network or use VPN. This g
 
 Use the bibliographies and the *cited by* functions to find related publications.
 
-For the organization of your references, we recommend to use [Mendeley](http://www.mendeley.com), a free and cross-platform reference management software. As a handy feature, Mendeley can automatically build your BibTeX files. Make sure to follow [these instructions](https://library.ethz.ch/en/publishing-and-archiving/writing-managing-references/managing-references/mendeley-institutional-edition.html) to access additional features.
+For the organization of your references, we recommend using [Mendeley](http://www.mendeley.com), a free and cross-platform reference management software. As a handy feature, Mendeley can automatically build your BibTeX files. Make sure to follow [these instructions](https://library.ethz.ch/en/publishing-and-archiving/writing-managing-references/managing-references/mendeley-institutional-edition.html) to access additional features.
+
+An alternative to Mendeley is [Zotero](https://www.zotero.org), "a free-to-use, platform-independent and cloud-based reference management software program". As a member of ETH Zurich you have [unlimited](https://library.ethz.ch/en/publishing-and-archiving/writing-managing-references/managing-references/zotero-institution.html) storage space.
+
 
 ## Presentation
 
 ### Intermediate Presentation ###
-An informal _intermediate presentation_ (no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation/discussion is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project. More specifically, the intermediate presentation:
+An informal _intermediate presentation_ (no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation/discussion is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss the main directions of the project. More specifically, the intermediate presentation:
  - is not public, i.e. is only attended by the student, the 1-2 supervisors and Prof. Siegwart
  - is rather a discussion than a presentation. Be prepared to be interrupted or asked questions while you present your work.
  - takes 8-10 minutes
  - does not necessarily require the use of slides. However, most students prepare ca. 5 slides (e.g. showing 1) Motivation, 2) Approach, 3) Work done so far and first results 4) current challenges 5) schedule and future work). Focus on the overall concepts rather than too many details when you discuss your work.
 
 ### Final Presentation ###
+
 The _final presentation_ will take place at the end of the project. A test run is presented to and discussed with the supervisors 2–5 days before the public final presentation.
 
 Exact dates and times for the intermediate and final presentations will be arranged by the lab administration.
@@ -58,13 +62,13 @@ The duration of the final presentations are
 
 The presentation is evaluated based on the final public presentation.
 
-For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www1.ethz.ch/hk/docs/corporate_design/buero).
+For the slides, we recommend using the template as it is provided in this repository in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www1.ethz.ch/hk/docs/corporate_design/buero).
 
 ## Report
 
 A report has to be handed in to the responsible supervisor. The report has to describe the full work performed during the entire project. A preliminary version has to be handed in **per e-mail or printed one week after the final presentation** or as determined with the supervisor. The preliminary version of the report is discussed with the supervisor. The report is evaluated based on the preliminary version with the requirement that the remarks are incorporated in the final report.
 
-We recommend to use the LaTeX template as it is provided in this repository in ``Report/``. Information on the usage of LaTeX is given in ``Manuals/The Not So Short Introduction to LaTeX 2E.pdf``. Also, make sure to be familiar with the style guide described in ``Manuals/LaTeX Style Guide.pdf``.
+We recommend using the LaTeX template as it is provided in this repository in ``Report/``. Information on the usage of LaTeX is given in ``Manuals/The Not So Short Introduction to LaTeX 2E.pdf``. Also, make sure to be familiar with the style guide described in ``Manuals/LaTeX Style Guide.pdf``.
 
 An online lecture on how to write a report can be found [here](https://www.youtube.com/watch?v=sSnxXQgUCyY).
 
